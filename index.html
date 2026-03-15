@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlie's Website</title>
+    <link rel="stylesheet" href="style.css">
+
+    <style>
+        nav ul {
+            list-style-type: none;
+            margin: 0;
+            padding: 0;
+        }
+ 
+        nav ul li {
+            display: inline;
+            margin-right: 20px;
+        }
+ 
+        nav ul li a {
+            text-decoration: none;
+            color: brown;
+        }
+    </style>
+</head>
+
+
+<body style="background:ivory;">
+    <h1 id="title">cc stands for: carlie chin</h1>
+
+    <nav>
+        <ul>
+            <li class="header"><a href="index.html">page 1</a></li>
+            <li class="header"><a href="pg2.html">page 2</a></li>
+        </ul>
+    </nav>
+
+    <img src=" https://media1.giphy.com/media/v1.Y2lkPTc5MGI3NjExa2Q5eThiZzdqeTNnZ3didmtqZ2g4ZHhoazNmb2dyMGsycXhvaW9ndyZlcD12MV9pbnRlcm5hbF9naWZfYnlfaWQmY3Q9Zw/1KoHKAmQhznUSxIwD3/giphy.gif" alt="" width = 200>
+
+    <p id = 'greeting'>hiya there! it's nice to meet you</p>
+   
+    <p id = 'name'><b>my name is carlie chin</b></p>
+
+    <p>I am a fourth year student at Northeastern University!
+        I study business administration with a concentration in finance and a minor in data science. 
+        For both of my co-ops, I have had the gracious opportunity to co-op at the same company: Wellington Management Company.</p>
+    
+    <img src="https://www.wellington.com/en/about-us/learn-more-about-our-firm/_jcr_content/root/container/container_1704040585/containerarea_copy/container_2142725281_203075613/timeline/timeline-container/image_794109374.coreimg.jpeg/1715835279260/1979-lobby1crop-70-.jpeg" alt="" width = 500>
+
+    <p>My first co-op was under their client-invoicing team. 
+        It was a very back-office position that allowed me to practice a lot of organization and Excel skills as I was calculating 
+        invoice fees and verifying billing payments daily. Not only that, but I was able to work with a wonderful team of people 
+        that I still try to keep in touch with to this day. In fact, it was the people of Wellington that brought me back to apply
+         again to the company for my second co-op.</p>
+
+    <p>My second co-op was quite different from my first. It was under the Equity Trading team and I was a Trade Coordinator. 
+        This position was middle-office meaning I was performing back-office reconciliation and verification tasks, but I was also
+         interacting with clients and brokers. This experience taught me <i>so much</i> about finance, trading, communication, everything.
+          I felt like I had a very steep learning curve because I came into this position with little background, but I think I eventually 
+          began to get my feet on the ground and I tried my best to push myself to improve up until my last day.</p>
+
+    <button id = 'pg2Button'; style="font-family: 'Courier New', Courier, monospace; background: lightsalmon;">traverse to pg2!</button>
+
+    <script>
+        const navigationButton = document.getElementById('pg2Button')
+        navigationButton.addEventListener('click', function(){
+            window.location.href = 'pg2.html';})
+    </script>
+
+    <p class="contacts"><a href="mailto:chin.car@northeastern.edu">my Email</a> <a href="https://www.linkedin.com/in/carliechin/">my LinkedIn</a> <a href="https://www.instagram.com/carlie._.chin?igsh=Mjl3ZXZ0N2twY3lx&utm_source=qr">my Instagram</a></p>

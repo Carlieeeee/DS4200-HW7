@@ -1,0 +1,61 @@
+p {
+    font-family: 'Courier New', Courier, monospace;
+    width: 500px;
+}
+
+#title {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color:rosybrown;
+    background-color: mistyrose;
+    border: 3px solid rosybrown;
+    padding: 10px 10px 10px 10px;
+    width: 500px;
+}
+
+#greeting {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: saddlebrown;
+    background-color: mistyrose;
+    border: 2px solid rosybrown;
+    padding: 5px 5px 5px 5px;
+    width: 350px;
+}
+
+#name {
+    text-align: center;
+    font-family: 'Courier New', Courier, monospace;
+    color: saddlebrown;
+    background-color: mistyrose;
+    border: 2px solid rosybrown;
+    padding: 5px 5px 5px 5px;
+    width: 230px;
+}
+
+.contacts {
+    text-align: center;
+    background-color: moccasin;
+    border: 2px solid tan;
+    padding: 20px 20px 20px 20px;
+    width: 330px;
+}
+
+a:link {
+    color: brown;
+    font-weight: bold;
+}
+
+a:hover {
+    color: tan;
+    font-weight: bold;
+}
+
+.header {
+    font-family: 'Courier New', Courier, monospace;
+    text-align: center;
+    background-color: moccasin;
+    border: 2px solid tan;
+    padding: 10px 10px 10px 10px;
+    width: 150px;
+}
